@@ -1,1 +1,1 @@
-Welcome to the 5jcup-site wiki!
+[[Install]]
