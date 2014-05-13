@@ -52,3 +52,11 @@ production:
 ```
 bundle exec wagon pull production -r pages content_entries
 ```
+
+# push data to server
+
+```
+bundle exec wagon push development -r pages content_entries # for development
+bundle exec wagon push staging -r pages content_entries # for staging
+bundle exec wagon push production -r pages content_entries # for production
+```
