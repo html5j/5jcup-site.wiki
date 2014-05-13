@@ -49,12 +49,13 @@ production:
 ```
 
 # pull data from production
+below commands will pull data of page templates and data entries (excludes files)
 ```
 bundle exec wagon pull production -r pages content_entries
 ```
 
 # push data to server
-
+below commands will push data of page templates and data entries (excludes files)
 ```
 bundle exec wagon push development -r pages content_entries # for development
 bundle exec wagon push staging -r pages content_entries # for staging
