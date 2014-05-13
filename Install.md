@@ -1,11 +1,11 @@
-# install mongodb 
+# Install mongodb 
 
 ```
 brew update
 brew install mongodb
 ```
 
-# clone sources
+# Clone sources
 
 ```
 git clone git@github.com:html5j/5jcup-site.git
@@ -13,20 +13,20 @@ cd html5j
 bundle install --path=vendor/bundle
 ```
 
-# start mongodb
+# Start mongodb
 
 `bundle exec mongod --dbpath=db/mongo`
 
-# start locomotive
+# Start locomotive
 
 `bundle exec rails server`
 
-# access locomotivecms
+# Access locomotivecms
 
 `open http://localhost:3000/locomotive`
 -> Create admin user through the browser
 
-# set apikeys
+# Create wagon environment
 
 ```
 gem install locomotivecms_wagon
@@ -48,13 +48,13 @@ production:
   ssl: true
 ```
 
-# pull data from production
+# Pull data from production
 below commands will pull data of page templates and data entries (excludes files)
 ```
 bundle exec wagon pull production -r pages content_entries
 ```
 
-# push data to server
+# Push data to server
 below commands will push data of page templates and data entries (excludes files)
 ```
 bundle exec wagon push development -r pages content_entries # for development
