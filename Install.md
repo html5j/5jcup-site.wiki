@@ -5,6 +5,12 @@ brew update
 brew install mongodb
 ```
 
+# Install bundler
+
+```
+gem install bundler
+```
+
 # Clone sources
 
 ```
