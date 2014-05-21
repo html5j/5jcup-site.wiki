@@ -36,7 +36,8 @@ bundle install --path=vendor/bundle
 
 ```
 gem install locomotivecms_wagon
-bundle exec wagon init html5j-content
+rbenv rehash # if you use rbenv
+wagon init html5j-content
 cd html5j-content
 ```
 edit config/deploy.yml
@@ -52,6 +53,13 @@ production:
   host: 5jcup.org
   api_key: {YOUR_API_KEY_OBTAINED_FROM_PRODUCTION_SERVER}
   ssl: true
+```
+
+# Initialize all data for development
+
+```
+bundle exec wagon pull staging
+bundle exec wagon push development
 ```
 
 # Pull data from production
