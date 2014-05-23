@@ -75,3 +75,8 @@ bundle exec wagon push development -r pages content_entries theme_assets # for d
 bundle exec wagon push staging -r pages content_entries theme_assets # for staging
 bundle exec wagon push production -r pages content_entries theme_assets # for production
 ```
+
+# Test
+```
+bundle exec guard start
+```
