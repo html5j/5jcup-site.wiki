@@ -65,13 +65,13 @@ bundle exec wagon push development
 # Pull data from production
 below commands will pull data of page templates and data entries (excludes files)
 ```
-bundle exec wagon pull production -r pages content_entries
+bundle exec wagon pull production -r pages content_entries theme_assets
 ```
 
 # Push data to server
 below commands will push data of page templates and data entries (excludes files)
 ```
-bundle exec wagon push development -r pages content_entries # for development
-bundle exec wagon push staging -r pages content_entries # for staging
-bundle exec wagon push production -r pages content_entries # for production
+bundle exec wagon push development -r pages content_entries theme_assets # for development
+bundle exec wagon push staging -r pages content_entries theme_assets # for staging
+bundle exec wagon push production -r pages content_entries theme_assets # for production
 ```
