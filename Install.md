@@ -80,3 +80,16 @@ bundle exec wagon push production -r pages content_entries theme_assets # for pr
 ```
 bundle exec guard start
 ```
+# Push engine to staging server
+```
+git remote add staging git@heroku.com:html5jcup.git
+git push staging master
+heroku restart --app html5jcup
+```
+
+# Push engine to production server
+```
+git remote add production git@heroku.com:fivejcup-prod.git
+git push production master
+heroku restart --app fivejcup-prod
+```
