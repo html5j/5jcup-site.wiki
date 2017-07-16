@@ -3,6 +3,10 @@
 ```
 brew update
 brew install mongodb
+# rmagick issue
+brew unlink imagemagick # unlink 7.x
+brew install imagemagick@6 # install 6.x
+brew link --force imagemagick@6
 ```
 
 # Install bundler
@@ -15,7 +19,12 @@ gem install bundler
 
 ```
 git clone git@github.com:html5j/5jcup-site.git
-cd html5j
+cd 5jcup-site
+gem install archive-tar-minitar
+bundle install --path=vendor/bundle
+cd vendor/bundle/ruby/2.0.0/gems/debugger-ruby_core_source-1.3.8
+rake add_source VERSION=2.0.0-p648
+cd -
 bundle install --path=vendor/bundle
 ```
 
